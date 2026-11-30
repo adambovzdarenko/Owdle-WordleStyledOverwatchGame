@@ -1,25 +1,25 @@
 {
   "secretCharacter": {
-    "name": "Baptiste",
-    "role": "Support",
-    "affiliation": "Talon (formerly) Overwatch",
+    "name": "Roadhog",
+    "role": "Tank",
+    "affiliation": "Junkers",
     "gender": "Male",
     "species": "Human",
-    "nationality": "Haiti 🇭🇹",
-    "releaseYear": 2019
+    "nationality": "Australia 🇦🇺",
+    "releaseYear": 2016
   },
   "secretQuote": {
-    "name": "Kiriko",
-    "quote": "(crushed sounds)",
-    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/6/65/Kiriko_-_%28crushed_sounds%29_%281%29.ogg"
+    "name": "Mercy",
+    "quote": "Activating healing stream!",
+    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/a/a3/Mercy_-_Activating_healing_stream.ogg"
   },
   "secretEmoji": {
-    "name": "Mauga",
-    "emojis": "🛡️💣🎶"
+    "name": "Wrecking Ball",
+    "emojis": "🐹🔩⚙️"
   },
   "secretSkin": {
     "name": "Echo",
-    "skin_name": "Retro Future",
-    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/8/81/Echo_Skin_Retro_Future.png"
+    "skin_name": "Ice Angel",
+    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/9/9c/Echo_Skin_Ice_Angel.png"
   }
 }
