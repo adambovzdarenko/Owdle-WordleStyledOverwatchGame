@@ -1,25 +1,25 @@
 {
   "secretCharacter": {
-    "name": "Brigitte",
+    "name": "Ana",
     "role": "Support",
     "affiliation": "Overwatch",
     "gender": "Female",
     "species": "Human",
-    "nationality": "Sweden 🇸🇪",
-    "releaseYear": 2018
+    "nationality": "Egypt 🇪🇬",
+    "releaseYear": 2016
   },
   "secretQuote": {
-    "name": "Genji",
-    "quote": "Don't blink next time.",
-    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/3/37/Genji_-_Don%27t_blink_next_time.ogg"
+    "name": "Orisa",
+    "quote": "Do not move.",
+    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/9/96/Orisa_-_Do_not_move.ogg"
   },
   "secretEmoji": {
-    "name": "Reaper",
-    "emojis": "💀🌫️🕶️"
+    "name": "Junkrat",
+    "emojis": "🔥🦴🏚️"
   },
   "secretSkin": {
-    "name": "Lifeweaver",
-    "skin_name": "Lifeguarder",
-    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/3/35/Lifeweaver_Skin_Lifeguarder.png"
+    "name": "Winston",
+    "skin_name": "Specimen 28",
+    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/b/b0/Winston_Skin_Specimen_28.png"
   }
 }
