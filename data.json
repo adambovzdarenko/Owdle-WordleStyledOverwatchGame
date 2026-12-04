@@ -1,25 +1,25 @@
 {
   "secretCharacter": {
-    "name": "Ana",
-    "role": "Support",
+    "name": "Reinhardt",
+    "role": "Tank",
     "affiliation": "Overwatch",
-    "gender": "Female",
+    "gender": "Male",
     "species": "Human",
-    "nationality": "Egypt 🇪🇬",
+    "nationality": "Germany 🇩🇪",
     "releaseYear": 2016
   },
   "secretQuote": {
-    "name": "Orisa",
-    "quote": "Do not move.",
-    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/9/96/Orisa_-_Do_not_move.ogg"
+    "name": "Winston",
+    "quote": "Ape-preciated!",
+    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/2/2e/Winston_-_Ape-preciated.ogg"
   },
   "secretEmoji": {
-    "name": "Junkrat",
-    "emojis": "🔥🦴🏚️"
+    "name": "Mei",
+    "emojis": "❄️🧊🐧"
   },
   "secretSkin": {
-    "name": "Winston",
-    "skin_name": "Specimen 28",
-    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/b/b0/Winston_Skin_Specimen_28.png"
+    "name": "Zenyatta",
+    "skin_name": "Pinocchio",
+    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/e/ee/Zenyatta_Skin_Pinocchio.png"
   }
 }
