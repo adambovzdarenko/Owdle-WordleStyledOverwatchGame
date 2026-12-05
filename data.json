@@ -1,25 +1,25 @@
 {
   "secretCharacter": {
-    "name": "Reinhardt",
-    "role": "Tank",
-    "affiliation": "Overwatch",
+    "name": "Torbjörn",
+    "role": "Damage",
+    "affiliation": "Ironclad Guild / Overwatch",
     "gender": "Male",
     "species": "Human",
-    "nationality": "Germany 🇩🇪",
+    "nationality": "Sweden 🇸🇪",
     "releaseYear": 2016
   },
   "secretQuote": {
-    "name": "Winston",
-    "quote": "Ape-preciated!",
-    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/2/2e/Winston_-_Ape-preciated.ogg"
+    "name": "Genji",
+    "quote": "The enemy has the lead!",
+    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/3/39/Genji_-_The_enemy_has_the_lead.ogg"
   },
   "secretEmoji": {
-    "name": "Mei",
-    "emojis": "❄️🧊🐧"
+    "name": "McCree / Cassidy",
+    "emojis": "🌵🛠️🐍"
   },
   "secretSkin": {
-    "name": "Zenyatta",
-    "skin_name": "Pinocchio",
-    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/e/ee/Zenyatta_Skin_Pinocchio.png"
+    "name": "D.Va",
+    "skin_name": "Officer",
+    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/9/94/D.Va_Skin_Officer.png"
   }
 }
