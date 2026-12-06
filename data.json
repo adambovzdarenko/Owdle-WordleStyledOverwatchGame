@@ -1,25 +1,25 @@
 {
   "secretCharacter": {
-    "name": "Torbjörn",
+    "name": "Widowmaker",
     "role": "Damage",
-    "affiliation": "Ironclad Guild / Overwatch",
-    "gender": "Male",
+    "affiliation": "Talon",
+    "gender": "Female",
     "species": "Human",
-    "nationality": "Sweden 🇸🇪",
+    "nationality": "France 🇫🇷",
     "releaseYear": 2016
   },
   "secretQuote": {
-    "name": "Genji",
-    "quote": "The enemy has the lead!",
-    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/3/39/Genji_-_The_enemy_has_the_lead.ogg"
+    "name": "Mei",
+    "quote": "Push the payload!",
+    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/3/3a/Mei_-_Push_the_payload.ogg"
   },
   "secretEmoji": {
-    "name": "McCree / Cassidy",
-    "emojis": "🌵🛠️🐍"
+    "name": "Moira",
+    "emojis": "💉🧛‍♀️🦹‍♀️"
   },
   "secretSkin": {
-    "name": "D.Va",
-    "skin_name": "Officer",
-    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/9/94/D.Va_Skin_Officer.png"
+    "name": "Winston",
+    "skin_name": "Monkey Business",
+    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/0/0f/Winston_Skin_Monkey_Business.png"
   }
 }
