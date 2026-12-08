@@ -1,25 +1,25 @@
 {
   "secretCharacter": {
-    "name": "Reaper",
-    "role": "Damage",
-    "affiliation": "Talon",
-    "gender": "Male",
+    "name": "D.Va",
+    "role": "Tank",
+    "affiliation": "MEKA / Overwatch",
+    "gender": "Female",
     "species": "Human",
-    "nationality": "United States 🇺🇸",
+    "nationality": "South Korea 🇰🇷",
     "releaseYear": 2016
   },
   "secretQuote": {
-    "name": "Ramattra",
-    "quote": "*name*:So, you were the one leading the fight against my forces in Numbani.Orisa:Yes. A fight you did not attend.*name*:Another location demanded my attention.Orisa:Did you fail there too?",
-    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/4/4b/Ramattra_-_So%2C_you_were_the_one_leading_the_fight_against_my_forces_in_Numbani.ogg"
+    "name": "Torbjörn",
+    "quote": "Molten Core",
+    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/c/c8/Torbj%C3%B6rn_-_Merry_molten_core.ogg"
   },
   "secretEmoji": {
-    "name": "Kiriko",
-    "emojis": "⛩️🐾🧃"
+    "name": "Lifeweaver",
+    "emojis": "🌸🪴🌈"
   },
   "secretSkin": {
-    "name": "Genji",
-    "skin_name": "Illidan",
-    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/e/ed/Genji_Skin_Illidan.png"
+    "name": "Zenyatta",
+    "skin_name": "Pinocchio",
+    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/e/ee/Zenyatta_Skin_Pinocchio.png"
   }
 }
