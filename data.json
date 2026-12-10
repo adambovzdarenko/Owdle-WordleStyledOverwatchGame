@@ -1,25 +1,25 @@
 {
   "secretCharacter": {
-    "name": "Hanzo",
-    "role": "Damage",
-    "affiliation": "Shimada Clan",
+    "name": "Mauga",
+    "role": "Tank",
+    "affiliation": "Talon",
     "gender": "Male",
     "species": "Human",
-    "nationality": "Japan 🇯🇵",
-    "releaseYear": 2016
+    "nationality": "Samoa 🇼🇸",
+    "releaseYear": 2023
   },
   "secretQuote": {
-    "name": "Kiriko",
-    "quote": "Protect the Repair Station!",
-    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/8/8b/Kiriko_-_Protect_the_Repair_Station.ogg"
+    "name": "Hazard",
+    "quote": "Set up here.",
+    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/d/df/Hazard_-_Set_up_here.ogg"
   },
   "secretEmoji": {
-    "name": "Ramattra",
-    "emojis": "🕉️🦾⚔️"
+    "name": "Kiriko",
+    "emojis": "🦊🩹🔮"
   },
   "secretSkin": {
-    "name": "Kiriko",
-    "skin_name": "Matsuri",
-    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/f/fe/Kiriko_Skin_Matsuri.png"
+    "name": "Moira",
+    "skin_name": "Fiery",
+    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/d/d9/Moira_Skin_Fiery.png"
   }
 }
