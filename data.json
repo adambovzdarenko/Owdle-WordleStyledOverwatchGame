@@ -1,25 +1,25 @@
 {
   "secretCharacter": {
-    "name": "Mauga",
+    "name": "Orisa",
     "role": "Tank",
-    "affiliation": "Talon",
-    "gender": "Male",
-    "species": "Human",
-    "nationality": "Samoa 🇼🇸",
-    "releaseYear": 2023
+    "affiliation": "Numbani Overwatch",
+    "gender": "Female",
+    "species": "Omnic",
+    "nationality": "Nigeria 🇳🇬",
+    "releaseYear": 2017
   },
   "secretQuote": {
-    "name": "Hazard",
-    "quote": "Set up here.",
-    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/d/df/Hazard_-_Set_up_here.ogg"
+    "name": "Brigitte",
+    "quote": "Payload's not looking so good...",
+    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/e/ed/Brigitte_-_Payload%27s_not_looking_so_good.ogg"
   },
   "secretEmoji": {
-    "name": "Kiriko",
-    "emojis": "🦊🩹🔮"
+    "name": "Brigitte",
+    "emojis": "👊❤️🛠️"
   },
   "secretSkin": {
-    "name": "Moira",
-    "skin_name": "Fiery",
-    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/d/d9/Moira_Skin_Fiery.png"
+    "name": "Torbjörn",
+    "skin_name": "Classic",
+    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/5/5f/Torbj%C3%B6rn_Skin_Classic.png"
   }
 }
