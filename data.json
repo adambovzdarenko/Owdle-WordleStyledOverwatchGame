@@ -1,25 +1,25 @@
 {
   "secretCharacter": {
-    "name": "Orisa",
+    "name": "Reinhardt",
     "role": "Tank",
-    "affiliation": "Numbani Overwatch",
-    "gender": "Female",
-    "species": "Omnic",
-    "nationality": "Nigeria 🇳🇬",
-    "releaseYear": 2017
+    "affiliation": "Overwatch",
+    "gender": "Male",
+    "species": "Human",
+    "nationality": "Germany 🇩🇪",
+    "releaseYear": 2016
   },
   "secretQuote": {
-    "name": "Brigitte",
-    "quote": "Payload's not looking so good...",
-    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/e/ed/Brigitte_-_Payload%27s_not_looking_so_good.ogg"
+    "name": "Doomfist",
+    "quote": "A masterful slaughter.",
+    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/7/72/Doomfist_-_A_masterful_slaughter.ogg"
   },
   "secretEmoji": {
-    "name": "Brigitte",
-    "emojis": "👊❤️🛠️"
+    "name": "Roadhog",
+    "emojis": "🐷🪝💣"
   },
   "secretSkin": {
-    "name": "Torbjörn",
-    "skin_name": "Classic",
-    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/5/5f/Torbj%C3%B6rn_Skin_Classic.png"
+    "name": "Reaper",
+    "skin_name": "Masquerade",
+    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/b/b8/Reaper_Skin_Masquerade.png"
   }
 }
