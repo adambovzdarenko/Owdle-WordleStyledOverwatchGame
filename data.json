@@ -1,25 +1,25 @@
 {
   "secretCharacter": {
-    "name": "Reinhardt",
-    "role": "Tank",
-    "affiliation": "Overwatch",
+    "name": "Zenyatta",
+    "role": "Support",
+    "affiliation": "Shambali",
     "gender": "Male",
-    "species": "Human",
-    "nationality": "Germany 🇩🇪",
+    "species": "Omnic",
+    "nationality": "Nepal 🇳🇵",
     "releaseYear": 2016
   },
   "secretQuote": {
-    "name": "Doomfist",
-    "quote": "A masterful slaughter.",
-    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/7/72/Doomfist_-_A_masterful_slaughter.ogg"
+    "name": "Genji",
+    "quote": "Don't blink next time.",
+    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/3/37/Genji_-_Don%27t_blink_next_time.ogg"
   },
   "secretEmoji": {
-    "name": "Roadhog",
-    "emojis": "🐷🪝💣"
+    "name": "Sombra",
+    "emojis": "💻🕵️‍♀️💀"
   },
   "secretSkin": {
-    "name": "Reaper",
-    "skin_name": "Masquerade",
-    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/b/b8/Reaper_Skin_Masquerade.png"
+    "name": "Wrecking Ball",
+    "skin_name": "Horizon",
+    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/0/00/Wrecking_Ball_Skin_Horizon.png"
   }
 }
