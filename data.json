@@ -1,25 +1,25 @@
 {
   "secretCharacter": {
-    "name": "Zenyatta",
+    "name": "Baptiste",
     "role": "Support",
-    "affiliation": "Shambali",
+    "affiliation": "Talon (formerly) Overwatch",
     "gender": "Male",
-    "species": "Omnic",
-    "nationality": "Nepal 🇳🇵",
-    "releaseYear": 2016
+    "species": "Human",
+    "nationality": "Haiti 🇭🇹",
+    "releaseYear": 2019
   },
   "secretQuote": {
-    "name": "Genji",
-    "quote": "Don't blink next time.",
-    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/3/37/Genji_-_Don%27t_blink_next_time.ogg"
+    "name": "Illari",
+    "quote": "Charger! Move!",
+    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/e/ec/Illari_-_Charger%21_Move.ogg"
   },
   "secretEmoji": {
-    "name": "Sombra",
-    "emojis": "💻🕵️‍♀️💀"
+    "name": "Baptiste",
+    "emojis": "🧴💉🩹"
   },
   "secretSkin": {
-    "name": "Wrecking Ball",
-    "skin_name": "Horizon",
-    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/0/00/Wrecking_Ball_Skin_Horizon.png"
+    "name": "Ana",
+    "skin_name": "Shrike",
+    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/7/7f/Ana_Skin_Shrike.png"
   }
 }
