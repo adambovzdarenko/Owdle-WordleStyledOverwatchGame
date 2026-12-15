@@ -1,25 +1,25 @@
 {
   "secretCharacter": {
-    "name": "Baptiste",
-    "role": "Support",
-    "affiliation": "Talon (formerly) Overwatch",
+    "name": "Wrecking Ball",
+    "role": "Tank",
+    "affiliation": "Junkers",
     "gender": "Male",
-    "species": "Human",
-    "nationality": "Haiti 🇭🇹",
-    "releaseYear": 2019
+    "species": "Hamster",
+    "nationality": "United States 🇺🇸",
+    "releaseYear": 2018
   },
   "secretQuote": {
-    "name": "Illari",
-    "quote": "Charger! Move!",
-    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/e/ec/Illari_-_Charger%21_Move.ogg"
+    "name": "Freja",
+    "quote": "Hey, stop the robot.",
+    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/3/39/Freja_-_Hey%2C_stop_the_robot.ogg"
   },
   "secretEmoji": {
-    "name": "Baptiste",
-    "emojis": "🧴💉🩹"
+    "name": "Ana",
+    "emojis": "💉👵🔭"
   },
   "secretSkin": {
-    "name": "Ana",
-    "skin_name": "Shrike",
-    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/7/7f/Ana_Skin_Shrike.png"
+    "name": "Juno",
+    "skin_name": "FEARLESS",
+    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/f/f9/Juno_Skin_FEARLESS.png"
   }
 }
