@@ -1,25 +1,25 @@
 {
   "secretCharacter": {
-    "name": "Wrecking Ball",
-    "role": "Tank",
-    "affiliation": "Junkers",
-    "gender": "Male",
-    "species": "Hamster",
-    "nationality": "United States 🇺🇸",
-    "releaseYear": 2018
+    "name": "Bastion",
+    "role": "Damage",
+    "affiliation": "Ironclad Guild",
+    "gender": "None",
+    "species": "Omnic",
+    "nationality": "Sweden 🇸🇪",
+    "releaseYear": 2016
   },
   "secretQuote": {
     "name": "Freja",
-    "quote": "Hey, stop the robot.",
-    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/3/39/Freja_-_Hey%2C_stop_the_robot.ogg"
+    "quote": "Got a target in mind?",
+    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/3/3f/Freja_-_Got_a_target_in_mind.ogg"
   },
   "secretEmoji": {
-    "name": "Ana",
-    "emojis": "💉👵🔭"
+    "name": "Zarya",
+    "emojis": "🏋️‍♀️🟣🔥"
   },
   "secretSkin": {
-    "name": "Juno",
-    "skin_name": "FEARLESS",
-    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/f/f9/Juno_Skin_FEARLESS.png"
+    "name": "Junkrat",
+    "skin_name": "Caution",
+    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/3/3d/Junkrat_Skin_Caution.png"
   }
 }
