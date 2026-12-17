@@ -1,25 +1,25 @@
 {
   "secretCharacter": {
-    "name": "Bastion",
-    "role": "Damage",
-    "affiliation": "Ironclad Guild",
-    "gender": "None",
-    "species": "Omnic",
-    "nationality": "Sweden 🇸🇪",
-    "releaseYear": 2016
+    "name": "Moira",
+    "role": "Support",
+    "affiliation": "Talon",
+    "gender": "Female",
+    "species": "Human",
+    "nationality": "Ireland 🇮🇪",
+    "releaseYear": 2017
   },
   "secretQuote": {
-    "name": "Freja",
-    "quote": "Got a target in mind?",
-    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/3/3f/Freja_-_Got_a_target_in_mind.ogg"
+    "name": "Zarya",
+    "quote": "D.Va: You're crazy strong, *name*. How many of me could you lift?*name*: With or without themech?",
+    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/c/cd/Zarya_-_With_or_without_the_mech.ogg"
   },
   "secretEmoji": {
-    "name": "Zarya",
-    "emojis": "🏋️‍♀️🟣🔥"
+    "name": "Roadhog",
+    "emojis": "😶💤💥"
   },
   "secretSkin": {
-    "name": "Junkrat",
-    "skin_name": "Caution",
-    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/3/3d/Junkrat_Skin_Caution.png"
+    "name": "Lifeweaver",
+    "skin_name": "Eros",
+    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/c/c5/Lifeweaver_Skin_Eros.png"
   }
 }
