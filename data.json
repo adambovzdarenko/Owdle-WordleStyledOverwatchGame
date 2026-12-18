@@ -1,25 +1,25 @@
 {
   "secretCharacter": {
-    "name": "Moira",
-    "role": "Support",
-    "affiliation": "Talon",
+    "name": "Pharah",
+    "role": "Damage",
+    "affiliation": "Overwatch",
     "gender": "Female",
     "species": "Human",
-    "nationality": "Ireland 🇮🇪",
-    "releaseYear": 2017
+    "nationality": "Egypt 🇪🇬 Canada 🇨🇦",
+    "releaseYear": 2016
   },
   "secretQuote": {
-    "name": "Zarya",
-    "quote": "D.Va: You're crazy strong, *name*. How many of me could you lift?*name*: With or without themech?",
-    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/c/cd/Zarya_-_With_or_without_the_mech.ogg"
+    "name": "Junkrat",
+    "quote": "A cavalcade of hits!",
+    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/e/ef/Junkrat_-_A_cavalcade_of_hits.ogg"
   },
   "secretEmoji": {
-    "name": "Roadhog",
-    "emojis": "😶💤💥"
+    "name": "Ashe",
+    "emojis": "🤠🔥🪙"
   },
   "secretSkin": {
-    "name": "Lifeweaver",
-    "skin_name": "Eros",
-    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/c/c5/Lifeweaver_Skin_Eros.png"
+    "name": "Sigma",
+    "skin_name": "Prophet",
+    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/b/b6/Sigma_Skin_Prophet.png"
   }
 }
