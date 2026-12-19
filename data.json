@@ -1,25 +1,25 @@
 {
   "secretCharacter": {
-    "name": "Pharah",
-    "role": "Damage",
-    "affiliation": "Overwatch",
+    "name": "Zarya",
+    "role": "Tank",
+    "affiliation": "Russian Defense Forces / Overwatch",
     "gender": "Female",
     "species": "Human",
-    "nationality": "Egypt 🇪🇬 Canada 🇨🇦",
+    "nationality": "Russia 🇷🇺",
     "releaseYear": 2016
   },
   "secretQuote": {
-    "name": "Junkrat",
-    "quote": "A cavalcade of hits!",
-    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/e/ef/Junkrat_-_A_cavalcade_of_hits.ogg"
+    "name": "Roadhog",
+    "quote": "Terrible vacation.(respawn)",
+    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/4/45/Roadhog_-_Terrible_vacation.ogg"
   },
   "secretEmoji": {
-    "name": "Ashe",
-    "emojis": "🤠🔥🪙"
+    "name": "Zarya",
+    "emojis": "🎖️🛡️🌸"
   },
   "secretSkin": {
-    "name": "Sigma",
-    "skin_name": "Prophet",
-    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/b/b6/Sigma_Skin_Prophet.png"
+    "name": "D.Va",
+    "skin_name": "White Cat",
+    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/d/d3/D.Va_Skin_White_Cat.png"
   }
 }
