@@ -1,25 +1,25 @@
 {
   "secretCharacter": {
-    "name": "Zarya",
-    "role": "Tank",
-    "affiliation": "Russian Defense Forces / Overwatch",
+    "name": "Symmetra",
+    "role": "Damage",
+    "affiliation": "Vishkar",
     "gender": "Female",
     "species": "Human",
-    "nationality": "Russia 🇷🇺",
+    "nationality": "India 🇮🇳",
     "releaseYear": 2016
   },
   "secretQuote": {
-    "name": "Roadhog",
-    "quote": "Terrible vacation.(respawn)",
-    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/4/45/Roadhog_-_Terrible_vacation.ogg"
+    "name": "D.Va",
+    "quote": "*name*: Genji! Let's go to the arcade after this.Genji: A battle's end calls for meditation. Not games.*name*: I get it. Everyone's scared to take on the best player in the world.Genji: ...Fine. I'll go.",
+    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/f/f8/D.Va_-_Genji%21_Let%27s_go_to_the_arcade_after_this.ogg"
   },
   "secretEmoji": {
-    "name": "Zarya",
-    "emojis": "🎖️🛡️🌸"
+    "name": "Hanzo",
+    "emojis": "🌀🧘‍♂️⛰️"
   },
   "secretSkin": {
-    "name": "D.Va",
-    "skin_name": "White Cat",
-    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/d/d3/D.Va_Skin_White_Cat.png"
+    "name": "Zenyatta",
+    "skin_name": "Zhuge Liang",
+    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/e/ec/Zenyatta_Skin_Zhuge_Liang.png"
   }
 }
