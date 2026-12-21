@@ -1,25 +1,25 @@
 {
   "secretCharacter": {
-    "name": "Symmetra",
-    "role": "Damage",
-    "affiliation": "Vishkar",
-    "gender": "Female",
-    "species": "Human",
-    "nationality": "India 🇮🇳",
-    "releaseYear": 2016
+    "name": "Doomfist",
+    "role": "Tank",
+    "affiliation": "Talon",
+    "gender": "Male",
+    "species": "Cyborg",
+    "nationality": "Nigeria 🇳🇬",
+    "releaseYear": 2017
   },
   "secretQuote": {
-    "name": "D.Va",
-    "quote": "*name*: Genji! Let's go to the arcade after this.Genji: A battle's end calls for meditation. Not games.*name*: I get it. Everyone's scared to take on the best player in the world.Genji: ...Fine. I'll go.",
-    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/f/f8/D.Va_-_Genji%21_Let%27s_go_to_the_arcade_after_this.ogg"
+    "name": "Doomfist",
+    "quote": "Slicers, coming in!",
+    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/c/cd/Doomfist_-_Slicers%2C_coming_in.ogg"
   },
   "secretEmoji": {
-    "name": "Hanzo",
-    "emojis": "🌀🧘‍♂️⛰️"
+    "name": "Venture",
+    "emojis": "🛠️⛏️🌍"
   },
   "secretSkin": {
-    "name": "Zenyatta",
-    "skin_name": "Zhuge Liang",
-    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/e/ec/Zenyatta_Skin_Zhuge_Liang.png"
+    "name": "Sojourn",
+    "skin_name": "Sea Soldier",
+    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/0/04/Sojourn_Skin_Sea_Soldier.png"
   }
 }
