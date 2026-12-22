@@ -1,25 +1,25 @@
 {
   "secretCharacter": {
-    "name": "Doomfist",
-    "role": "Tank",
-    "affiliation": "Talon",
-    "gender": "Male",
-    "species": "Cyborg",
-    "nationality": "Nigeria 🇳🇬",
-    "releaseYear": 2017
+    "name": "Illari",
+    "role": "Support",
+    "affiliation": "Inti Warriors",
+    "gender": "Female",
+    "species": "Human",
+    "nationality": "Peru 🇵🇪",
+    "releaseYear": 2023
   },
   "secretQuote": {
-    "name": "Doomfist",
-    "quote": "Slicers, coming in!",
-    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/c/cd/Doomfist_-_Slicers%2C_coming_in.ogg"
+    "name": "Ana",
+    "quote": "Am I boring you?",
+    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/6/66/Ana_-_Am_I_boring_you.ogg"
   },
   "secretEmoji": {
-    "name": "Venture",
-    "emojis": "🛠️⛏️🌍"
+    "name": "Soldier: 76",
+    "emojis": "🇺🇸🎯👴"
   },
   "secretSkin": {
     "name": "Sojourn",
-    "skin_name": "Sea Soldier",
-    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/0/04/Sojourn_Skin_Sea_Soldier.png"
+    "skin_name": "Troop Commander",
+    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/8/8e/Sojourn_Skin_Troop_Commander.png"
   }
 }
