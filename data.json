@@ -1,25 +1,25 @@
 {
   "secretCharacter": {
-    "name": "Illari",
+    "name": "Baptiste",
     "role": "Support",
-    "affiliation": "Inti Warriors",
-    "gender": "Female",
+    "affiliation": "Talon (formerly) Overwatch",
+    "gender": "Male",
     "species": "Human",
-    "nationality": "Peru 🇵🇪",
-    "releaseYear": 2023
+    "nationality": "Haiti 🇭🇹",
+    "releaseYear": 2019
   },
   "secretQuote": {
-    "name": "Ana",
-    "quote": "Am I boring you?",
-    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/6/66/Ana_-_Am_I_boring_you.ogg"
+    "name": "Ramattra",
+    "quote": "Better, much better.",
+    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/c/ca/Ramattra_-_Better._Much_better.ogg"
   },
   "secretEmoji": {
-    "name": "Soldier: 76",
-    "emojis": "🇺🇸🎯👴"
+    "name": "Bastion",
+    "emojis": "🤖🔫🎶"
   },
   "secretSkin": {
-    "name": "Sojourn",
-    "skin_name": "Troop Commander",
-    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/8/8e/Sojourn_Skin_Troop_Commander.png"
+    "name": "Orisa",
+    "skin_name": "Retro Future",
+    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/1/1e/Orisa_Skin_Retro_Future.png"
   }
 }
