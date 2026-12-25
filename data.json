@@ -1,25 +1,25 @@
 {
   "secretCharacter": {
-    "name": "Lucio",
-    "role": "Support",
+    "name": "Mei",
+    "role": "Damage",
     "affiliation": "Overwatch",
-    "gender": "Male",
+    "gender": "Female",
     "species": "Human",
-    "nationality": "Brazil 🇧🇷",
+    "nationality": "China 🇨🇳",
     "releaseYear": 2016
   },
   "secretQuote": {
-    "name": "Sigma",
-    "quote": "My colleagues will return shortly.",
-    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/e/ea/Sigma_-_My_colleagues_will_return_shortly.ogg"
+    "name": "Tracer",
+    "quote": "Just too fast for you.",
+    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/5/5b/Tracer_-_Just_too_fast_for_you.ogg"
   },
   "secretEmoji": {
-    "name": "Sombra",
-    "emojis": "🫥🔓👾"
+    "name": "Orisa",
+    "emojis": "🦾🛡️🦒"
   },
   "secretSkin": {
-    "name": "Ashe",
-    "skin_name": "Sunflower",
-    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/1/12/Ashe_Skin_Sunflower.png"
+    "name": "Zenyatta",
+    "skin_name": "Leaf",
+    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/9/96/Zenyatta_Skin_Leaf.png"
   }
 }
