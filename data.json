@@ -1,25 +1,25 @@
 {
   "secretCharacter": {
-    "name": "Mei",
-    "role": "Damage",
-    "affiliation": "Overwatch",
+    "name": "Juno",
+    "role": "Support",
+    "affiliation": "Project Red Promise",
     "gender": "Female",
     "species": "Human",
-    "nationality": "China 🇨🇳",
-    "releaseYear": 2016
+    "nationality": "Mars🚀",
+    "releaseYear": 2024
   },
   "secretQuote": {
-    "name": "Tracer",
-    "quote": "Just too fast for you.",
-    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/5/5b/Tracer_-_Just_too_fast_for_you.ogg"
+    "name": "McCree / Cassidy",
+    "quote": "Tracer: I heard you were a bounty hunter in the years after Overwatch went down.*name*: Who told you that?Tracer: Did you catch anybody good?*name*: My bills were always paid. I'll leave it at that.",
+    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/4/4c/Tracer_-_I_heard_you_were_a_bounty_hunter_in_the_years_after_Overwatch_went_down.ogg"
   },
   "secretEmoji": {
-    "name": "Orisa",
-    "emojis": "🦾🛡️🦒"
+    "name": "Zarya",
+    "emojis": "🏋️‍♀️🟣🔥"
   },
   "secretSkin": {
-    "name": "Zenyatta",
-    "skin_name": "Leaf",
-    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/9/96/Zenyatta_Skin_Leaf.png"
+    "name": "Torbjörn",
+    "skin_name": "Norse",
+    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/9/96/Torbj%C3%B6rn_Skin_Norse.png"
   }
 }
