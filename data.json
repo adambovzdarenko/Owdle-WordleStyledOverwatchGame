@@ -1,25 +1,25 @@
 {
   "secretCharacter": {
-    "name": "Genji",
+    "name": "Symmetra",
     "role": "Damage",
-    "affiliation": "Overwatch",
-    "gender": "Male",
-    "species": "Cyborg",
-    "nationality": "Japan 🇯🇵",
+    "affiliation": "Vishkar",
+    "gender": "Female",
+    "species": "Human",
+    "nationality": "India 🇮🇳",
     "releaseYear": 2016
   },
   "secretQuote": {
-    "name": "Hazard",
-    "quote": "Baddies pushing. Stop 'em!",
-    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/6/67/Hazard_-_Baddies_pushing._Stop_%27em.ogg"
+    "name": "Torbjörn",
+    "quote": "Are you on the cinnamon? The payload's moving!",
+    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/0/0b/Torbj%C3%B6rn_-_Are_you_on_the_cinnamon._The_payload%27s_moving.ogg"
   },
   "secretEmoji": {
-    "name": "Tracer",
-    "emojis": "🏃‍♀️↩️🔫"
+    "name": "Hanzo",
+    "emojis": "🎯👁️‍🗨️🪓"
   },
   "secretSkin": {
-    "name": "Bastion",
-    "skin_name": "Defense Matrix",
-    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/d/d4/Bastion_Skin_Defense_Matrix.png"
+    "name": "Baptiste",
+    "skin_name": "Vyolèt",
+    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/b/bd/Baptiste_Skin_Vyol%C3%A8t.png"
   }
 }
