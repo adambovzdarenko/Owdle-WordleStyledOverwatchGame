@@ -1,25 +1,25 @@
 {
   "secretCharacter": {
-    "name": "Pharah",
+    "name": "Widowmaker",
     "role": "Damage",
-    "affiliation": "Overwatch",
+    "affiliation": "Talon",
     "gender": "Female",
     "species": "Human",
-    "nationality": "Egypt 🇪🇬 Canada 🇨🇦",
+    "nationality": "France 🇫🇷",
     "releaseYear": 2016
   },
   "secretQuote": {
-    "name": "D.Va",
-    "quote": "Stop that Breacher, fast!",
-    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/3/30/D.Va_-_Stop_that_Breacher%2C_fast.ogg"
+    "name": "Symmetra",
+    "quote": "All according to plan.",
+    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/a/a4/Symmetra_-_All_according_to_plan.ogg"
   },
   "secretEmoji": {
     "name": "Mercy",
-    "emojis": "👼🩺💛"
+    "emojis": "🏥🪄🔋"
   },
   "secretSkin": {
-    "name": "Mei",
-    "skin_name": "Hu Tou Mao",
-    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/b/b2/Mei_Skin_Hu_Tou_Mao.png"
+    "name": "Ana",
+    "skin_name": "Wasteland",
+    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/7/71/Ana_Skin_Wasteland.png"
   }
 }
