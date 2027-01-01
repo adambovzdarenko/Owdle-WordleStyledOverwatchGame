@@ -1,25 +1,25 @@
 {
   "secretCharacter": {
-    "name": "Hanzo",
-    "role": "Damage",
-    "affiliation": "Shimada Clan",
-    "gender": "Male",
+    "name": "Ana",
+    "role": "Support",
+    "affiliation": "Overwatch",
+    "gender": "Female",
     "species": "Human",
-    "nationality": "Japan 🇯🇵",
+    "nationality": "Egypt 🇪🇬",
     "releaseYear": 2016
   },
   "secretQuote": {
-    "name": "Soldier: 76",
-    "quote": "Enemies reengaging.",
-    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/b/b7/Soldier_76_-_Enemies_reengaging.ogg"
+    "name": "Sojourn",
+    "quote": "Let's bring you home.",
+    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/0/09/Sojourn_-_Let%27s_bring_you_home.ogg"
   },
   "secretEmoji": {
     "name": "Ramattra",
-    "emojis": "🟣🪬☠️"
+    "emojis": "⚫🧘‍♂️📢"
   },
   "secretSkin": {
-    "name": "Mercy",
-    "skin_name": "Dragoon",
-    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/1/1e/Mercy_Skin_Dragoon.png"
+    "name": "Doomfist",
+    "skin_name": "Carbon Fiber",
+    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/8/8d/Doomfist_Skin_Carbon_Fiber.png"
   }
 }
