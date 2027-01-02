@@ -1,25 +1,25 @@
 {
   "secretCharacter": {
-    "name": "Ana",
-    "role": "Support",
+    "name": "Reinhardt",
+    "role": "Tank",
     "affiliation": "Overwatch",
-    "gender": "Female",
+    "gender": "Male",
     "species": "Human",
-    "nationality": "Egypt 🇪🇬",
+    "nationality": "Germany 🇩🇪",
     "releaseYear": 2016
   },
   "secretQuote": {
-    "name": "Sojourn",
-    "quote": "Let's bring you home.",
-    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/0/09/Sojourn_-_Let%27s_bring_you_home.ogg"
+    "name": "Reaper",
+    "quote": "Where's your holiday spirit?",
+    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/f/f3/Reaper_-_Where%27s_your_holiday_spirit.ogg"
   },
   "secretEmoji": {
-    "name": "Ramattra",
-    "emojis": "⚫🧘‍♂️📢"
+    "name": "Mauga",
+    "emojis": "🔥🧔🏾🔫"
   },
   "secretSkin": {
-    "name": "Doomfist",
-    "skin_name": "Carbon Fiber",
-    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/8/8d/Doomfist_Skin_Carbon_Fiber.png"
+    "name": "Genji",
+    "skin_name": "Genos",
+    "url": "https://static.wikia.nocookie.net/overwatch_gamepedia/images/d/da/Genji_Skin_Genos.png"
   }
 }
